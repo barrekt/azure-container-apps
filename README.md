@@ -1,2 +1,2 @@
-# lets-build-aca
-Repository containing code for my 'Let's build' series on Azure Container Apps
+# Azure Container Apps
+Repository containing code for building Azure Container Apps using YouTube series provided by https://github.com/willvelida
